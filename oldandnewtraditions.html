@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Old & New Traditions | Texas A&M</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #470803;
+      margin: 0;
+      padding: 0;
+    }
+    table.main {
+      background-color: #FFFFFF;
+      width: 800px;
+      margin: 30px auto;
+      padding: 15px;
+      border-collapse: collapse;
+      border-radius: 12px;
+      box-shadow: 4px 4px 12px rgba(0,0,0,0.3);
+    }
+    h1, h2, h3, h4 {
+      margin: 5px;
+      text-align: center;
+      font-family: Georgia, serif;
+    }
+    h1 { color: #500000; font-size: 2.5em; }
+    h2 { color: #73000A; font-size: 2em; }
+    h3, h4 { color: #333; }
+    hr {
+      border: 2px solid #73000A;
+      width: 80%;
+      margin: 10px auto;
+    }
+    p {
+      font-size: 1em;
+      line-height: 1.4em;
+      margin: 10px 0;
+      text-align: justify;
+    }
+    a { color: #73000A; text-decoration: none; font-weight: bold; }
+    a:hover { text-decoration: underline; }
+    .nav-links { text-align: center; margin: 15px 0; font-weight: bold; }
+    .tradition-table {
+      width: 100%;
+      margin-top: 20px;
+      border-collapse: collapse;
+    }
+    .tradition-table td {
+      padding: 10px;
+      vertical-align: top;
+      text-align: center;
+    }
+    .tradition-table img {
+      width: 400px;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+      display: block;
+      margin: 0 auto 10px auto;
+    }
+    footer {
+      text-align: center;
+      margin: 20px 0;
+      font-style: italic;
+    }
+    /* ✅ Fixed marquee so it stays within the white box */
+    .marquee-container {
+      width: 80%;
+      margin: 20px auto;
+      overflow: hidden;
+      background-color: #fff;
+      border-top: 2px solid #73000A;
+      border-bottom: 2px solid #73000A;
+      border-radius: 8px;
+      box-sizing: border-box;
+    }
+    .marquee {
+      display: inline-block;
+      white-space: nowrap;
+      color: #73000A;
+      font-weight: bold;
+      font-family: Georgia, serif;
+      padding: 10px 0;
+      animation: scroll-left 15s linear infinite;
+    }
+    @keyframes scroll-left {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+  </style>
+</head>
+<body>
+  <table class="main">
+    <tr>
+      <td>
+        <!-- Header Section -->
+        <h1>Texas A&M Traditions</h1>
+        <h2>Current Tradition: Aggie Replant</h2>
+        <h2>New Tradition: Aggie Roots Ceremony</h2>
+        <h3>Group Members: Ava Grieg and JJ Johnson</h3>
+        <h4>Date: 10/2025</h4>
+
+        <hr>
+
+        <!-- Navigation Links -->
+        <div class="nav-links">
+          <a href="index.html">Home</a> | 
+          Old & New Traditions | 
+          <a href="groupmembers.html">Group Members</a>
+        </div>
+
+        <hr>
+
+        <!-- Traditions Table -->
+        <table class="tradition-table">
+          <tr>
+            <td>
+              <h2>Old Tradition: Aggie Replant</h2>
+              <h3>Creator: Scott Hantman | Established: Spring 1991 | Occurs: Fall (Nov 1, 2025)</h3>
+              <p>
+                Aggie Replant is a student-led environmental service organization dedicated to restoring 
+                and enhancing local ecosystems through large-scale tree planting. Originating in 1991 
+                to replace trees used for the Aggie Bonfire, it has grown into a major tradition known 
+                as Replant Day. Thousands of students volunteer annually to plant trees, promoting 
+                environmental awareness and community unity. The tradition reflects Aggie values 
+                of selfless service, sustainability, and community.
+              </p>
+              <h4>Aggie Replant</h4>
+              <img src="IMG_2464.jpg" alt="Students participating in Aggie Replant">
+            </td>
+            <td>
+              <h2>New Tradition: Aggie Roots Ceremony</h2>
+              <h3>Occurs: Fall & Spring (End of Semester)</h3>
+              <p>
+                Upon graduation, every Texas A&M graduate can plant a native Texas tree in the 
+                “Aggie Grove.” Each tree bears a QR tag linking to an online archive of the graduate’s 
+                class year, memories, and reflections from fellow Aggies, creating a digital time capsule. 
+                Over time, the grove becomes a living archive of Aggie history, symbolizing growth and 
+                lasting connection to the Aggie family.
+              </p>
+              <h4>Aggie Roots Ceremony</h4>
+              <img src="pexels-thirdman-7656721.jpg" alt="Students participating in Aggie Roots Ceremony">
+            </td>
+          </tr>
+        </table>
+
+        <!-- ✅ Marquee limited to white content area -->
+        <div class="marquee-container">
+          <div class="marquee">
+            Group Members: Ava Grieg and JJ Johnson
+          </div>
+        </div>
+
+        <hr>
+
+        <footer>
+          Get in Touch: <a href="mailto:avagreig@tamu.edu">avagreig@tamu.edu</a> | 
+          <a href="mailto:jj.johnson@tamu.edu">jj.johnson@tamu.edu</a>
+        </footer>
+
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
